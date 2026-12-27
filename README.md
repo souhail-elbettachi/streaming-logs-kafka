@@ -4,7 +4,7 @@
 
 <br>
 
-[![CI](https://img.shields.io/github/actions/workflow/status/Bilal-Jellaoui/streaming-logs-kafka/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/Bilal-Jellaoui/streaming-logs-kafka/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/souhail-elbettachi/streaming-logs-kafka/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/souhail-elbettachi/streaming-logs-kafka/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache%20Kafka-3.7.0-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -20,6 +20,12 @@
 <sub>Mode panne activé : <code>/checkout</code> renvoie HTTP 503. Les deux moteurs comptent <b>10 erreurs sur 40 requêtes</b> et le tableau de bord déclenche l'<b>ALERTE</b>.</sub>
 
 </div>
+
+> **Ma version** du projet réalisé en équipe avec Bilal Jellaoui, Ali Nouar, Mohamed Azil, Ayoub Echihami et Youssef Benayad.
+> Dépôt d'origine : [Bilal-Jellaoui/streaming-logs-kafka](https://github.com/Bilal-Jellaoui/streaming-logs-kafka). L'historique Git conserve les commits de chacun.
+>
+> **Ma partie :** vérification des moteurs A et B, benchmark et rapport ([`verification-benchmark/`](verification-benchmark)).
+
 
 ---
 
