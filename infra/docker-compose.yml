@@ -6,7 +6,7 @@ services:
     restart: unless-stopped
     hostname: kafka-1
     ports:
-      - "9098:9092"
+      - "127.0.0.1:9098:9092"
     environment:
       CLUSTER_ID: "4L6g3nShT-eMCtK--X86sw"
       KAFKA_NODE_ID: 1
@@ -33,7 +33,7 @@ services:
     restart: unless-stopped
     hostname: kafka-2
     ports:
-      - "9094:9092"
+      - "127.0.0.1:9094:9092"
     environment:
       CLUSTER_ID: "4L6g3nShT-eMCtK--X86sw"
       KAFKA_NODE_ID: 2
@@ -60,7 +60,7 @@ services:
     restart: unless-stopped
     hostname: kafka-3
     ports:
-      - "9096:9092"
+      - "127.0.0.1:9096:9092"
     environment:
       CLUSTER_ID: "4L6g3nShT-eMCtK--X86sw"
       KAFKA_NODE_ID: 3

@@ -31,3 +31,11 @@ infra/jmeter/*.jmx.bak
 
 # Logs JMeter
 infra/jmeter/*.log
+
+# Secrets et bases locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite3

@@ -6,8 +6,8 @@ echo   Lancement de SoukLine E-Commerce (Spring Boot + Tomcat Embedded)
 echo ==============================================================================
 
 if "%JAVA_HOME%"=="" (
-    if exist "C:\Users\med\.jdks\openjdk-24.0.1" (
-        set "JAVA_HOME=C:\Users\med\.jdks\openjdk-24.0.1"
+    if exist "%USERPROFILE%\.jdks\openjdk-24.0.1" (
+        set "JAVA_HOME=%USERPROFILE%\.jdks\openjdk-24.0.1"
     )
 )
 
